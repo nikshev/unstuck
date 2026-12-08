@@ -1,0 +1,9 @@
+{
+  "name": "g47-address-swap",
+  "private": true,
+  "description": "g47 - detection and measurement tools only (no clipboard access, no address generation)",
+  "dependencies": {
+    "ethereum-blockies-base64": "1.0.2",
+    "ethers": "6.13.4"
+  }
+}
